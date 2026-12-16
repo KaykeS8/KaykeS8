@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://pbs.twimg.com/profile_banners/964974856856133632/1733852827/1500x500" alt="Banner" width="100%" height="200" style="object-fit: cover;">
   
-  ## Desenvolvedor Backend Java
+  ## Desenvolvedor Full Stack
 </div>
 
 <div align="center">
